@@ -1,6 +1,13 @@
 # Data files
 /Sample.csv
 
+# Large media files (too big for GitHub)
+*.mp4
+*.gif
+*.mov
+*.avi
+*.mkv
+
 # Operating System Files
 .DS_Store
 .DS_Store?
